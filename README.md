@@ -59,4 +59,6 @@ Este projeto **não funciona com o executável (.exe) do Discord**. Por questõe
 
    uvicorn main:app --port 8000
 
-   python scraper.py
+   python scraper.py  (Chrome padão)
+
+   python scraper.py --opera
