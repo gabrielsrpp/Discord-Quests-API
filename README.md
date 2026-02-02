@@ -25,6 +25,14 @@ Retorno JSON com os dados capturados e armazenados no MongoDB:
 #
 <img width="1537" height="832" alt="image" src="https://github.com/user-attachments/assets/beed4728-6aa6-48d8-8a8b-39e49dc1c9f9" />
 
+#
+
+<img width="1542" height="828" alt="image" src="https://github.com/user-attachments/assets/e1ddcc38-a37a-49fe-9031-0ea54e8159bf" />
+
+
+#
+
+<img width="436" height="364" alt="image" src="https://github.com/user-attachments/assets/bec011bd-e875-4c91-887e-eab90b0c73b9" />
 
 
 ---
