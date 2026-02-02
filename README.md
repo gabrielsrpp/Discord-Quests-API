@@ -14,11 +14,18 @@ Este projeto é um ecossistema completo para monitorar, capturar e exibir as mis
 
 ### 1. Painel de Missões no Discord
 O robô acessa esta interface para extrair os dados:
-![Interface do Discord]([COLOQUE_AQUI_A_SUA_PRINT_DA_TELA_DE_QUESTS])
+
+#
+<img width="1219" height="867" alt="image" src="https://github.com/user-attachments/assets/62f0174a-2304-4830-bd78-888b5d2ee036" />
+
 
 ### 2. API em Funcionamento
 Retorno JSON com os dados capturados e armazenados no MongoDB:
-![JSON da API]([COLOQUE_AQUI_A_SUA_PRINT_DA_API_RODANDO])
+
+#
+<img width="1537" height="832" alt="image" src="https://github.com/user-attachments/assets/beed4728-6aa6-48d8-8a8b-39e49dc1c9f9" />
+
+
 
 ---
 
@@ -45,5 +52,7 @@ Este projeto **não funciona com o executável (.exe) do Discord**. Por questõe
 1. **Instale as dependências:**
    ```bash
    pip install -r requirements.txt
+   
    playwright install chromium
+   
    adicione seu MONGO_URI no arquivo .env
