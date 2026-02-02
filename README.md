@@ -3,7 +3,7 @@
 Este projeto é um ecossistema completo para monitorar, capturar e exibir as missões (Quests) do Discord que dão Orbs. Ele utiliza automação de navegador para contornar áreas logadas, armazena os dados em nuvem (NoSQL) e os expõe através de uma API moderna.
 
 ## 🚀 Funcionalidades
-- **Scraper Pro:** Automação com Playwright que utiliza cookies do navegador (Chrome ou Opera GX) para acessar a área logadas de Quests.
+- **Scraper:** Automação com Playwright que utiliza cookies do navegador (Chrome ou Opera GX) para acessar a área logadas de Quests.
 - **Detecção Inteligente:** Identifica se a missão está "Disponível" ou "Expirada" analisando os cards em tempo real.
 - **Database Cloud:** Persistência no MongoDB Atlas com lógica de não duplicidade.
 - **API REST:** Interface FastAPI com documentação Swagger automática.
@@ -56,3 +56,7 @@ Este projeto **não funciona com o executável (.exe) do Discord**. Por questõe
    playwright install chromium
    
    adicione seu MONGO_URI no arquivo .env
+
+   uvicorn main:app --port 8000
+
+   python scraper.py
