@@ -1,0 +1,49 @@
+# 🎮 Discord Orb Missions Tracker API
+
+Este projeto é um ecossistema completo para monitorar, capturar e exibir as missões (Quests) do Discord que dão Orbs. Ele utiliza automação de navegador para contornar áreas logadas, armazena os dados em nuvem (NoSQL) e os expõe através de uma API moderna.
+
+## 🚀 Funcionalidades
+- **Scraper Pro:** Automação com Playwright que utiliza cookies do navegador (Chrome ou Opera GX) para acessar a área logadas de Quests.
+- **Detecção Inteligente:** Identifica se a missão está "Disponível" ou "Expirada" analisando os cards em tempo real.
+- **Database Cloud:** Persistência no MongoDB Atlas com lógica de não duplicidade.
+- **API REST:** Interface FastAPI com documentação Swagger automática.
+
+---
+
+## 📸 Demonstração do Projeto
+
+### 1. Painel de Missões no Discord
+O robô acessa esta interface para extrair os dados:
+![Interface do Discord]([COLOQUE_AQUI_A_SUA_PRINT_DA_TELA_DE_QUESTS])
+
+### 2. API em Funcionamento
+Retorno JSON com os dados capturados e armazenados no MongoDB:
+![JSON da API]([COLOQUE_AQUI_A_SUA_PRINT_DA_API_RODANDO])
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+- **Linguagem:** Python 3.x
+- **Framework API:** FastAPI
+- **Automação:** Playwright (Chromium)
+- **Banco de Dados:** MongoDB Atlas (NoSQL)
+- **Servidor:** Uvicorn
+
+---
+
+## ⚙️ Como Funciona (Importante!)
+
+### ⚠️ Requisito de Login
+Este projeto **não funciona com o executável (.exe) do Discord**. Por questões de segurança e facilidade de acesso a dados, a automação utiliza o **Contexto Persistente** do seu navegador web.
+
+**Para funcionar corretamente:**
+1. Você deve estar logado na sua conta do Discord através do seu navegador (Chrome ou Opera GX).
+2. O navegador deve estar fechado no momento em que você rodar o script, para que o Playwright possa assumir o controle do seu perfil de usuário e cookies.
+
+### Passos para Rodar:
+
+1. **Instale as dependências:**
+   ```bash
+   pip install -r requirements.txt
+   playwright install chromium
+   adicione seu MONGO_URI no arquivo .env
